@@ -1,0 +1,43 @@
+{
+  "game": "Defilade",
+  "steamAppId": 5246700,
+  "tracker_url": "https://www.defiladegame.space/guides/defilade-patch-notes-tracker",
+  "patches": [
+    {
+      "version": "v0.1.261",
+      "date": "2026-12-21",
+      "highlights": [
+        "Tank Direct Fire (press F)",
+        "Right-click Tank Reverse-Drag",
+        "Rebels Tunnel Barracks (130 supply)",
+        "4-second IED fuse"
+      ]
+    },
+    {
+      "version": "v0.1.256",
+      "date": "2026-12-20",
+      "highlights": [
+        "Full Single-Player Saved Games",
+        "Recover Previous Save fallback"
+      ]
+    },
+    {
+      "version": "v0.1.250",
+      "date": "2026-12-18",
+      "highlights": [
+        "MBT armor & firepower buffs",
+        "250m Mortar lethality update",
+        "Mobile AA accuracy & range buff",
+        "Map edge handling"
+      ]
+    },
+    {
+      "version": "v0.1.247",
+      "date": "2026-12-17",
+      "highlights": [
+        "Quick Match lobby improvements",
+        "Ambulance Medics healing workflow"
+      ]
+    }
+  ]
+}

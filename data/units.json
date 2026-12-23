@@ -1,0 +1,360 @@
+{
+  "game": "Defilade",
+  "steamAppId": 5246700,
+  "patch": "v0.1.261",
+  "updatedAt": "2026-12-23",
+  "source": "https://www.defiladegame.space/items",
+  "count": 35,
+  "units": [
+    {
+      "id": "a-10-warthog",
+      "name": "A-10 Warthog Strike",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Helipad close-air-support strike that fires two missiles at the top threat in the target ring or walks its real-recorded GAU-8 cannon across infantry.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-a-10-warthog"
+    },
+    {
+      "id": "ah-64-apache",
+      "name": "AH-64 Apache Gunship",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "BlueFor attack helicopter deployed from the helipad to hunt enemy armor columns and exposed squads.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-ah-64-apache"
+    },
+    {
+      "id": "ambulance-medics",
+      "name": "Ambulance & Medics",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Armored medical carrier deploying unarmed green-cross medics who enter buildings and roofs to carry wounded troops under automatic smoke cover.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-ambulance-medics"
+    },
+    {
+      "id": "ammo-truck",
+      "name": "Ammo Supply Truck",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Essential logistics vehicle costing 308 supply in Skirmish (750 in Frontlines) after v0.1.250's +20% toughness buff.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-ammo-truck"
+    },
+    {
+      "id": "atgm-team",
+      "name": "ATGM Team",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Dedicated anti-tank guided missile squad reduced from 1000 to 700 supply in Skirmish (v0.1.250); blocked by vehicle Pop Smoke screens.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-atgm-team"
+    },
+    {
+      "id": "b-52-bomber",
+      "name": "B-52 Mine Drop & Carpet Bomb",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Strategic bomber call-in from the helipad capable of carpet-bombing trench lines into collapse or seeding hidden mine strips.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-b-52-bomber"
+    },
+    {
+      "id": "bm-21-grad",
+      "name": "BM-21 GRAD Rocket Artillery",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Eastern mobile rocket artillery barrage platform built to saturate towns, trench lines, and staging areas with lethal direct hits.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-bm-21-grad"
+    },
+    {
+      "id": "bmp-3-ifv",
+      "name": "BMP-3 IFV",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Fast Eastern IFV with 115 m cannon and 216 m missile (194 m in Skirmish); hits hard but explodes from a single direct tank shell.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-bmp-3-ifv"
+    },
+    {
+      "id": "bridge-tank",
+      "name": "Bridge Layer Tank",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Engineering armored vehicle that lays instant bridges across rivers in Frontlines and DEFEND waves; destroy it early to strand enemy waves.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-bridge-tank"
+    },
+    {
+      "id": "bunker-fort",
+      "name": "Reinforced Bunker",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Fortified concrete defensive position (72 supply) shielding squads from small arms and shrapnel at key choke points.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-bunker-fort"
+    },
+    {
+      "id": "c-ram-hq",
+      "name": "C-RAM HQ Point Defense",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Automated headquarters defense turret that shoots down incoming rockets, artillery shells, bombs, and hostile drones.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-c-ram-hq"
+    },
+    {
+      "id": "drone-operator",
+      "name": "FPV Drone Operator",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Recon and strike specialist with a direct FLY IT YOURSELF button on the unit card for manual first-person FPV flight.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-drone-operator"
+    },
+    {
+      "id": "gepard-spaag",
+      "name": "Gepard SPAAG",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Western self-propelled anti-aircraft gun buffed by 15% in v0.1.250 to shred helicopters, jets, and incoming one-way drones.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-gepard-spaag"
+    },
+    {
+      "id": "ka-52-helicopter",
+      "name": "KA-52 Attack Helicopter",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Eastern heavy attack helicopter added in v0.1.246, purchased at the helipad to counter armored breakthroughs and entrenched flanks.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-ka-52-helicopter"
+    },
+    {
+      "id": "kub-sam",
+      "name": "Kub SAM Battery",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Medium-range Eastern surface-to-air missile system whose tracking accuracy was tightened in v0.1.250.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-kub-sam"
+    },
+    {
+      "id": "leopard-2a7v",
+      "name": "Leopard 2A7V MBT",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Western Main Battle Tank with Direct Fire (F), reverse-drag, 115 m anti-infantry and 264 m anti-vehicle range.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-leopard-2a7v"
+    },
+    {
+      "id": "m119-howitzer",
+      "name": "M119 Howitzer",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Western towed field artillery delivering heavy indirect fire that collapses fortified trenches and suppresses enemy lines.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-m119-howitzer"
+    },
+    {
+      "id": "m2a3-bradley",
+      "name": "M2A3 Bradley IFV",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Western Infantry Fighting Vehicle sporting a 115 m autocannon and 216 m missile (194 m in Skirmish) that survives one tank shell.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-m2a3-bradley"
+    },
+    {
+      "id": "mg-trench-pit",
+      "name": "Machine Gun Emplacement",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Static heavy machine gun position (34 supply) that automatically digs a sandbagged firing pit when placed along a trench.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-mg-trench-pit"
+    },
+    {
+      "id": "mortar-team",
+      "name": "Mortar Team",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Indirect infantry fire support buffed to 250 m range in every mode except Frontlines; direct mortar hits kill infantry outright.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-mortar-team"
+    },
+    {
+      "id": "one-way-drone-east",
+      "name": "One-Way Drone (East)",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Loitering munition strike card for RedFor priced at 1700 supply in v0.1.261; now takes 35% more damage from enemy gunfire.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-one-way-drone-east"
+    },
+    {
+      "id": "one-way-drone-rebels",
+      "name": "One-Way Drone (Rebels)",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Rebels one-way attack drone card priced at 1900 supply in v0.1.261; deadly against exposed armor when enemy AA is suppressed.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-one-way-drone-rebels"
+    },
+    {
+      "id": "rebel-4x4-technical",
+      "name": "4x4 Technical",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Fast Rebel wheeled transport improved in v0.1.261 so squads stepping off a stationary 4x4 move immediately without stumbling.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-rebel-4x4-technical"
+    },
+    {
+      "id": "rebel-ied",
+      "name": "Rebel IED Emplacement",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Concealed explosive ambush trap (70 supply) buffed in v0.1.261 from 11 seconds down to a 4-second plant time with automatic crew dismount.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-rebel-ied"
+    },
+    {
+      "id": "rebel-rifle-squad",
+      "name": "Rebel Rifle Squad",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Low-cost Rebel frontline infantry roughly half the supply price of West/East squads, ideal for tunnel flanks and urban swarms.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-rebel-rifle-squad"
+    },
+    {
+      "id": "scud-missile",
+      "name": "Scud Missile Launcher",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Rebels heavy ballistic missile strike priced at 2200 supply in v0.1.261 with full launch plume and roaring ascent audio.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-scud-missile"
+    },
+    {
+      "id": "su-35-jet",
+      "name": "SU-35 Strike Jet",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "RedFor helipad jet call-in that launches dual missiles at high-value vehicles inside the target ring or strafes infantry formations.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-su-35-jet"
+    },
+    {
+      "id": "t-90-mbt",
+      "name": "T-90 Main Battle Tank",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Eastern Main Battle Tank upgraded with +20% toughness, 264 m vehicle range, synchronized coaxial MG, reverse-drag, and F-key Direct Fire.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-t-90-mbt"
+    },
+    {
+      "id": "tank-trench-traps",
+      "name": "Tank Trench & Traps",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Anti-armor ditch (26 supply, pair with 7-supply Tank Traps and 4-supply Mines) built to channel MBTs into ATGM kill zones.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-tank-trench-traps"
+    },
+    {
+      "id": "tos-1a-flamethrower",
+      "name": "TOS-1A Heavy Rocket System",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Short-to-mid-range Eastern heavy rocket artillery ideal for clearing urban strongpoints and dug-in squads.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-tos-1a-flamethrower"
+    },
+    {
+      "id": "trench-line",
+      "name": "Infantry Trench",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Free curved earth-and-timber trench line with sandbag lips; vulnerable to heavy shells and carpet bombs that cave walls in.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-trench-line"
+    },
+    {
+      "id": "tunnel-aid-post",
+      "name": "Tunnel Aid Post",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Subterranean medical chamber (120 supply) built inside Rebel tunnel networks to stabilize wounded fighters off the surface.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-tunnel-aid-post"
+    },
+    {
+      "id": "tunnel-barracks",
+      "name": "Tunnel Barracks",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Rebel underground barracks dug into tunnel walls (130 supply); trains squads 4x slower below ground and collapses if an enemy enters undefended.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-tunnel-barracks"
+    },
+    {
+      "id": "verba-manpads",
+      "name": "Verba Air Defense Team",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Portable Eastern infantry air-defense team upgraded in v0.1.250 with sharper missile tracking against low-flying helicopters.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-verba-manpads"
+    },
+    {
+      "id": "zu-23-aa",
+      "name": "ZU-23 Anti-Aircraft Gun",
+      "faction": "",
+      "role": "",
+      "cost": "",
+      "range": "",
+      "summary": "Eastern twin-barrel autocannon boosted in v0.1.250 to punish enemy air support and shoot down drones faster.",
+      "wiki_url": "https://www.defiladegame.space/items#entry-zu-23-aa"
+    }
+  ]
+}
